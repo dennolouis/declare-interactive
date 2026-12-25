@@ -38,6 +38,19 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
+    <!-- Hidden by default. Shows until GDC 2027 ends: midnight after Mar 4, San Francisco time. -->
+    <aside class="event-banner" id="gdc-banner" aria-label="GDC 2027 announcement" hidden>
+      <div class="container event-banner-inner">
+        <p><strong>GDC 2027</strong> Mar 1–4<span class="event-banner-city">, San Francisco</span>. Play Calamity: Rebirth at GDC Play, booth 2307.</p>
+        <p>Talk: “From Code to Experience: Engineering Better Games”</p>
+      </div>
+    </aside>
+    <script>
+      if (Date.now() < Date.parse("2027-03-05T00:00:00-08:00")) {
+        document.getElementById("gdc-banner").hidden = false;
+      }
+    </script>
+
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="#home" aria-label="Declare Interactive home">
