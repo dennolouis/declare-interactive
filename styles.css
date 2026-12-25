@@ -82,10 +82,35 @@ figure {
   transform: translateY(0);
 }
 
+.event-banner {
+  border-bottom: 1px solid var(--color-line);
+  background: var(--color-highlight);
+  color: var(--color-bg);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.event-banner-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 28px;
+  padding: 9px 0;
+}
+
+.event-banner p {
+  margin: 0;
+}
+
+.event-banner strong {
+  margin-right: 6px;
+  font-weight: 800;
+}
+
+/* No "top" value, so the header sits directly below the event banner when it shows. */
 .site-header {
   position: absolute;
   z-index: 10;
-  top: 0;
   left: 0;
   width: 100%;
   border-bottom: 1px solid rgba(255, 255, 255, 0.16);
@@ -753,6 +778,14 @@ figure {
 @media (max-width: 680px) {
   html {
     scroll-padding-top: 70px;
+  }
+
+  .event-banner {
+    font-size: 12px;
+  }
+
+  .event-banner-city {
+    display: none;
   }
 
   .container {
